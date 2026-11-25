@@ -105,9 +105,9 @@ export function Hero() {
   return (
     <section id="inicio" ref={secao} tabIndex={-1} aria-labelledby="titulo-inicio" className="hero">
       <div className="hero-composicao">
-        <h1 id="titulo-inicio" lang="en" className="titulo-monumental hero-titulo">
-          <span className="hero-linha-titulo">FULL STACK</span>{" "}
-          <span className="hero-linha-titulo">DEVELOPER.</span>
+        <h1 id="titulo-inicio" className="titulo-monumental hero-titulo">
+          <span className="hero-linha-titulo">DEV</span>{" "}
+          <span className="hero-linha-titulo">FULL STACK.</span>
         </h1>
 
         <div className="hero-arte" aria-hidden="true">

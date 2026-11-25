@@ -31,7 +31,7 @@ function separarLetras(palco: HTMLElement, seletor: string, aria: "auto" | "none
 
 // ============================================================
 // 2. ORIGEM DA CORTINA
-// O círculo nasce do ponto final de "PURPOSE.", já com a frase
+// O círculo nasce do ponto final de "PROPÓSITO.", já com a frase
 // na escala do fim do ato 3 (origem à esquerda).
 // ============================================================
 const escalaFinalFrase = 1.1;
@@ -113,7 +113,7 @@ function montarCinematicaCompleta(palco: HTMLElement) {
     )
     .to(".hero-arte", { y: "-4svh", scale: 1.2, duration: 0.3 }, 0)
     .to(".hero-arte", { x: "18vw", y: "-8svh", scale: 1.04, duration: 0.3 }, 0.3)
-    .from(letrasFrase.chars, { yPercent: 115, duration: 0.18, stagger: 0.012 }, 0.36)
+    .from(letrasFrase.chars, { yPercent: 140, duration: 0.18, stagger: 0.012 }, 0.36)
     .to(".cinematica-frase", { scale: escalaFinalFrase, duration: 0.15 }, 0.62)
     .to(".hero-arte", { y: "-18svh", scale: 0.86, opacity: 0.2, duration: 0.25 }, 0.65)
     .fromTo(
@@ -163,7 +163,7 @@ function montarCinematicaLeve(palco: HTMLElement) {
   });
 
   gsap.from(letrasFrase.chars, {
-    yPercent: 115,
+    yPercent: 140,
     ease: "none",
     stagger: 0.03,
     scrollTrigger: {
@@ -213,13 +213,13 @@ export function Cinematica() {
     <div ref={palco} className="cinematica">
       <Hero />
       <div className="cinematica-frase-palco">
-        <p lang="en" className="cinematica-frase">
-          <span className="texto-leitor">CODE WITH PURPOSE.</span>
+        <p className="cinematica-frase">
+          <span className="texto-leitor">CÓDIGO COM PROPÓSITO.</span>
           <span className="cinematica-mascara" aria-hidden="true">
-            <span className="cinematica-linha">CODE WITH</span>
+            <span className="cinematica-linha">CÓDIGO COM</span>
           </span>{" "}
           <span className="cinematica-mascara" aria-hidden="true">
-            <span className="cinematica-linha">PURPOSE.</span>
+            <span className="cinematica-linha">PROPÓSITO.</span>
           </span>
         </p>
       </div>
