@@ -11,6 +11,10 @@ TASK 14, SEO e metadados. Status: TODO.
 TASK 13, performance (2026-11-19). Preload do busto e `sizes` corretos no celular. PageSpeed
 Insights da página publicada: Performance 99, Best Practices 100, LCP 1,8 s.
 
+Depois dela (2026-11-25, sem commit): títulos do site em pt-BR e acento do Ó da frase da
+cinemática escondido até a frase entrar (`yPercent` 140). Comparado quadro a quadro com o site
+publicado no Playwright em 375, 768, 1024 e 1440 px.
+
 ## Implementações existentes
 
 - Base em `src/app/` e `src/styles/`: tokens, fontes locais (@fontsource) e base `/Portfolio/`.
@@ -19,11 +23,11 @@ Insights da página publicada: Performance 99, Best Practices 100, LCP 1,8 s.
   webp.
 - `Cinematica.tsx` envolve o Hero:
   - desktop (≥ 64rem): pin por 300% da altura, em três atos (título se desfaz, busto de perfil e
-    frase "CODE WITH PURPOSE.", círculo claro que emenda no Sobre);
+    frase "CÓDIGO COM PROPÓSITO.", círculo claro que emenda no Sobre);
   - celular e tablet: versão leve sem pin;
   - movimento reduzido: frase estática, sem canvas.
-- Sobre, Selected Work (17 projetos: 5 destaques e 12 em "Ver mais"; carrossel no celular),
-  Experiência, Tech Stack e Contato com conteúdo real.
+- Sobre, Projetos selecionados (17 projetos: 5 destaques e 12 em "Ver mais"; carrossel no celular),
+  Experiência, Tecnologias e Contato com conteúdo real.
 - Animações: revelação ao entrar na tela, títulos letra por letra, troca de tom entre seções,
   parallax dos projetos, cursor com rótulo sobre os projetos, botões magnéticos e e-mail embaralhado ao
   copiar. Catálogo em `ANIMATIONS.md`.

@@ -30,12 +30,12 @@ painel administrativo, hospedagem fora do GitHub Pages.
 
 1. Header (identidade à esquerda, navegação à direita, menu fullscreen no mobile)
 2. Hero (título monumental, cabeça 3D, CTA, indicador de scroll)
-3. Transição cinematográfica (seção fixada, frase "CODE WITH PURPOSE.")
+3. Transição cinematográfica (seção fixada, frase "CÓDIGO COM PROPÓSITO.")
 4. Sobre (fundo claro)
-5. Selected Work (projetos)
+5. Projetos selecionados (projetos)
 6. Experiência
-7. Tech Stack
-8. Contato "LET'S TALK." e rodapé
+7. Tecnologias
+8. Contato "VAMOS CONVERSAR." e rodapé
 
 ## Requisitos funcionais
 

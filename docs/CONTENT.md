@@ -19,7 +19,8 @@ naquela época. Revisar se algo mudou.
 
 ## Textos do Hero
 
-- Título: `FULL STACK DEVELOPER.` (em inglês, por estética).
+- Título: `DEV FULL STACK.` (todo o site em pt-BR desde 25/11/2026). "DESENVOLVEDOR" não cabe
+  no tamanho do título e perdia a sobreposição com o busto.
 - Nome: `MARCOS ROBERTO DOS SANTOS JUNIOR.`
 - Subtítulo: "Desenvolvendo experiências digitais, sistemas e automações."
 - Os textos informativos ficam em português.
@@ -90,7 +91,7 @@ Só tecnologia que aparece em código real dos repositórios ou no estágio. Lis
 
 ## Contato
 
-- Título: "LET'S TALK."
+- Título: "VAMOS CONVERSAR."
 - Ações: GitHub, LinkedIn, e-mail com botão de copiar e currículo (quando existir).
 - Sem formulário.
 

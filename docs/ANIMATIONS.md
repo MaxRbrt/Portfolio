@@ -50,16 +50,19 @@ Pela D08, nenhuma animação usa rótulo de seção numerado. Os "separadores" s
 ## ANIM-CINE-01 — Seção cinematográfica fixada
 
 - Objetivo: ligar Hero → Sobre numa seção fixada com `ScrollTrigger` (`pin`, `scrub`).
-- Elementos: textos do Hero, `grupoScroll`, luzes, frase "CODE WITH PURPOSE.".
+- Elementos: textos do Hero, `grupoScroll`, luzes, frase "CÓDIGO COM PROPÓSITO.".
 - Implementado em `src/sections/hero/Cinematica.tsx` (D15). Pin de 300% da altura, `scrub: 0.8`,
   a partir de 64rem:
   - Ato 1 (0–30%): letras do título voam em ordem aleatória; o busto aproxima.
   - Ato 2 (30–65%): o busto vai de perfil para a direita; a frase entra letra por letra.
   - Ato 3 (65–100%): a frase cresce para 1,1; o busto recua; um círculo claro nasce do ponto
-    final de "PURPOSE." e cobre o palco, emendando no Sobre. A partir de 90% o cabeçalho troca
+    final de "PROPÓSITO." e cobre o palco, emendando no Sobre. A partir de 90% o cabeçalho troca
     para o tema claro.
 - Abaixo de 64rem: sem pin; o título se desfaz e o busto recua enquanto o Hero sai; as letras da
   frase sobem com a rolagem.
+- Letras da frase escondidas com `yPercent` 140 (não 115): a máscara tem folga de 0,16em em cima
+  para o acento do Ó, e com 115 esse acento aparecia como tracinho branco no Hero antes da frase
+  entrar (25/11, conferido no Playwright em 1024 e 1440 px).
 - Reverso: simétrico, pelo `scrub`. Reduced motion: sem pin, frase estática.
 - Risco anotado (QA, TASK 12): na escala 1,1 a frase passa 67 px da borda direita em 1440 px. O
   `overflow-x: clip` do `body` corta e o usuário não rola na horizontal.
@@ -126,5 +129,5 @@ Pela D08, nenhuma animação usa rótulo de seção numerado. Os "separadores" s
 
 ## ANIM-CONTACT-01 — Contato e retorno ao topo
 
-- Título "LET'S TALK." com máscara; botão copiar e-mail com feedback (`aria-live="polite"`);
+- Título "VAMOS CONVERSAR." com máscara; botão copiar e-mail com feedback (`aria-live="polite"`);
   retorno ao topo com rolagem suave nativa. Reduced motion: salto direto.
