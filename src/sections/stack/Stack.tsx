@@ -17,10 +17,10 @@ export function Stack() {
       className="stack secao-cinza"
     >
       <div className="stack-conteudo">
-        <h2 id="titulo-stack" lang="en" className="titulo-secao">
+        <h2 id="titulo-stack" className="titulo-secao">
           <span className="mascara-linha">
             <span className="linha-revelada" data-revelar="mascara">
-              Tech Stack.
+              Tecnologias.
             </span>
           </span>
         </h2>

@@ -18,7 +18,7 @@ const secoesPortfolio = [
   { id: "sobre", rotulo: "Sobre", tema: "claro" },
   { id: "projetos", rotulo: "Projetos", tema: "claro" },
   { id: "experiencia", rotulo: "Experiência", tema: "escuro" },
-  { id: "stack", rotulo: "Tech Stack", tema: "escuro" },
+  { id: "stack", rotulo: "Tecnologias", tema: "escuro" },
   { id: "contato", rotulo: "Contato", tema: "escuro" },
 ] as const satisfies readonly SecaoNavegacao[];
 

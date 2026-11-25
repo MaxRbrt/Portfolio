@@ -265,15 +265,15 @@ export function Projetos() {
       className="projetos secao-clara"
     >
       <div className="projetos-conteudo">
-        <h2 id="titulo-projetos" lang="en" className="titulo-secao">
+        <h2 id="titulo-projetos" className="titulo-secao">
           <span className="mascara-linha">
             <span className="linha-revelada" data-revelar="mascara">
-              Selected
+              Projetos
             </span>
           </span>
           <span className="mascara-linha">
             <span className="linha-revelada" data-revelar="mascara">
-              Work.
+              selecionados.
             </span>
           </span>
         </h2>

@@ -134,7 +134,7 @@ body {
 }
 
 .titulo-secao {
-  font-size: min(var(--tamanho-h2), 18vw);
+  font-size: min(var(--tamanho-h2), 12.5vw);
   font-weight: 900;
   letter-spacing: -0.04em;
   line-height: 0.88;
