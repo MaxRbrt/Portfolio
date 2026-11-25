@@ -26,7 +26,7 @@ export function Sobre() {
 
         <p className="sobre-abertura" data-revelar="bloco">
           Desenvolvedor full stack em Taquarituba, SP. Construo APIs, telas e automações e busco
-          minha primeira vaga como júnior.
+          minha primeira vaga como júnior, de preferência remota.
         </p>
 
         <p className="sobre-texto" data-revelar="bloco">
@@ -39,7 +39,7 @@ export function Sobre() {
           <div className="sobre-fato" data-revelar="bloco">
             <dt>Agora</dt>
             <dd>
-              Estágio em desenvolvimento na Transroni
+              Estagiário de desenvolvimento na Transroni
               <span className="sobre-data">desde jul. 2026</span>
             </dd>
           </div>

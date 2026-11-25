@@ -15,7 +15,7 @@ naquela época. Revisar se algo mudou.
 - LinkedIn: https://www.linkedin.com/in/marcos-roberto-68310737a/
 - GitHub: https://github.com/MaxRbrt
 - Currículo em PDF: PENDENTE.
-- Objetivo: primeira vaga como desenvolvedor full stack júnior.
+- Objetivo: primeira vaga como desenvolvedor full stack júnior, de preferência remota.
 
 ## Textos do Hero
 
@@ -67,7 +67,8 @@ dependem de login ou de API ficaram na tela de entrar.
 
 ## Experiência (publicado)
 
-- Transroni, Taquarituba, SP. Estágio em desenvolvimento desde julho de 2026.
+- Transroni, Taquarituba, SP. Estagiário de desenvolvimento desde julho de 2026 (mesmo cargo do
+  LinkedIn e do currículo).
 - Atividades: APIs REST em NestJS com TypeORM e MySQL, telas em React com TypeScript e automações no
   n8n integrando APIs e webhooks.
 - PENDENTE confirmar o restante do briefing: refatoração e padronização de componentes, dashboards e
