@@ -18,7 +18,7 @@
 }
 
 .contato-titulo {
-  font-size: min(var(--tamanho-h1), 19vw);
+  font-size: min(var(--tamanho-h1), 14vw);
 }
 
 .contato-acoes {
@@ -86,6 +86,7 @@
 
   .contato-titulo {
     grid-column: 1 / 8;
+    font-size: min(var(--tamanho-h1), 8vw, 140px);
   }
 
   .contato-acoes {

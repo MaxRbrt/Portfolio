@@ -87,15 +87,15 @@ export function Contato() {
     >
       <div className="secao-fundo" aria-hidden="true" />
       <div className="contato-conteudo">
-        <h2 id="titulo-contato" lang="en" className="titulo-monumental contato-titulo">
+        <h2 id="titulo-contato" className="titulo-monumental contato-titulo">
           <span className="mascara-linha">
             <span className="linha-revelada" data-revelar="mascara">
-              LET&apos;S
+              VAMOS
             </span>
           </span>
           <span className="mascara-linha">
             <span className="linha-revelada" data-revelar="mascara">
-              TALK.
+              CONVERSAR.
             </span>
           </span>
         </h2>
