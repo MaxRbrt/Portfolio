@@ -25,8 +25,8 @@ export function Sobre() {
         </h2>
 
         <p className="sobre-abertura" data-revelar="bloco">
-          Desenvolvedor full stack em Taquarituba, SP. Construo APIs, telas e automações e busco
-          minha primeira vaga como júnior, de preferência remota.
+          Desenvolvedor full stack em Taquarituba, SP, com experiência em suporte técnico e
+          atendimento. Busco vaga júnior remota em desenvolvimento, suporte ou automação.
         </p>
 
         <p className="sobre-texto" data-revelar="bloco">
