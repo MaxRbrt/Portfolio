@@ -13,7 +13,7 @@ export type Experiencia = {
 
 export const experiencias: readonly Experiencia[] = [
   {
-    periodo: "jul. 2026 — atual",
+    periodo: "jul. 2026 — dez. 2026",
     cargo: "Estagiário de desenvolvimento",
     organizacao: "Transroni",
     local: "Taquarituba, SP",
