@@ -102,7 +102,8 @@ export function Contato() {
 
         <div className="contato-acoes" data-revelar="bloco">
           <p className="contato-chamada">
-            Procurando um desenvolvedor júnior para o time? Escreva para mim.
+            Procurando alguém para desenvolvimento, suporte ou automação? Disponível para início
+            imediato. Escreva para mim.
           </p>
           <a ref={linkEmail} className="contato-email" href={`mailto:${emailContato}`}>
             {emailContato}
