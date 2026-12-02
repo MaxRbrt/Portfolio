@@ -30,17 +30,17 @@ export function Sobre() {
         </p>
 
         <p className="sobre-texto" data-revelar="bloco">
-          Hoje sou estagiário de desenvolvimento na Transroni. Crio e mantenho APIs REST em NestJS
-          com TypeORM e MySQL, faço telas em React com TypeScript e automatizo processos no n8n,
-          integrando APIs e webhooks.
+          Estagiei em desenvolvimento na Transroni de julho a dezembro de 2026. Criei e mantive APIs
+          REST em NestJS com TypeORM e MySQL, fiz telas em React com TypeScript e automatizei
+          processos no n8n, integrando APIs e webhooks.
         </p>
 
         <dl className="sobre-fatos">
           <div className="sobre-fato" data-revelar="bloco">
-            <dt>Agora</dt>
+            <dt>Último estágio</dt>
             <dd>
               Estagiário de desenvolvimento na Transroni
-              <span className="sobre-data">desde jul. 2026</span>
+              <span className="sobre-data">jul. a dez. 2026</span>
             </dd>
           </div>
           <div className="sobre-fato" data-revelar="bloco">
