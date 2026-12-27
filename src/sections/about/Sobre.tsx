@@ -25,8 +25,8 @@ export function Sobre() {
         </h2>
 
         <p className="sobre-abertura" data-revelar="bloco">
-          Desenvolvedor full stack em Taquarituba, SP, com experiência em suporte técnico e
-          atendimento. Busco vaga júnior remota em desenvolvimento, suporte ou automação.
+          Desenvolvedor full stack em Taquarituba, SP. Busco vaga júnior remota em desenvolvimento
+          ou automação.
         </p>
 
         <p className="sobre-texto" data-revelar="bloco">
@@ -47,7 +47,7 @@ export function Sobre() {
             <dt>Formação</dt>
             <dd>
               Análise e Desenvolvimento de Sistemas, UNEDUVALE (Avaré)
-              <span className="sobre-data">conclusão prevista em dez. 2026</span>
+              <span className="sobre-data">concluído em dez. 2026</span>
             </dd>
           </div>
         </dl>

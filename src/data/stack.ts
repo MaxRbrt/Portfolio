@@ -12,7 +12,7 @@ export type GrupoStack = {
 export const gruposStack: readonly GrupoStack[] = [
   {
     nome: "Linguagens",
-    tecnologias: ["TypeScript", "JavaScript", "Python", "PHP", "HTML", "CSS"],
+    tecnologias: ["TypeScript", "JavaScript", "Python", "HTML", "CSS"],
   },
   {
     nome: "Tela",

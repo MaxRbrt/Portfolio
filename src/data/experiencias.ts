@@ -24,10 +24,10 @@ export const experiencias: readonly Experiencia[] = [
     ],
   },
   {
-    periodo: "conclusão prevista em dez. 2026",
+    periodo: "concluído em dez. 2026",
     cargo: "Análise e Desenvolvimento de Sistemas",
     organizacao: "UNEDUVALE",
     local: "Avaré, SP",
-    atividades: ["Graduação em andamento."],
+    atividades: ["Curso superior de tecnologia concluído. Colação de grau em janeiro de 2027."],
   },
 ];

@@ -27,12 +27,12 @@ naquela época. Revisar se algo mudou.
 
 ## Sobre (publicado)
 
-- Estagiário de desenvolvimento na Transroni desde julho de 2026.
-- Cria e mantém APIs REST em NestJS com TypeORM e MySQL.
-- Faz telas em React com TypeScript.
-- Faz automações no n8n, integrando APIs e webhooks.
-- Formação: Análise e Desenvolvimento de Sistemas na UNEDUVALE (Avaré), conclusão prevista para
-  dezembro de 2026. Status: cursando.
+- Estagiário de desenvolvimento na Transroni de julho a dezembro de 2026.
+- Criou e manteve APIs REST em NestJS com TypeORM e MySQL.
+- Fez telas em React com TypeScript.
+- Fez automações no n8n, integrando APIs e webhooks.
+- Formação: Análise e Desenvolvimento de Sistemas na UNEDUVALE (Avaré), concluída em dezembro de
+  2026. Colação de grau em janeiro de 2027.
 
 Não incluir certificações, anos de experiência, resultados financeiros nem número de projetos.
 
@@ -68,8 +68,8 @@ dependem de login ou de API ficaram na tela de entrar.
 
 ## Experiência (publicado)
 
-- Transroni, Taquarituba, SP. Estagiário de desenvolvimento desde julho de 2026 (mesmo cargo do
-  LinkedIn e do currículo).
+- Transroni, Taquarituba, SP. Estagiário de desenvolvimento de julho a dezembro de 2026 (mesmo
+  cargo do LinkedIn e do currículo).
 - Atividades: APIs REST em NestJS com TypeORM e MySQL, telas em React com TypeScript e automações no
   n8n integrando APIs e webhooks.
 - PENDENTE confirmar o restante do briefing: refatoração e padronização de componentes, dashboards e
@@ -80,7 +80,7 @@ dependem de login ou de API ficaram na tela de entrar.
 
 Só tecnologia que aparece em código real dos repositórios ou no estágio. Lista em `src/data/stack.ts`.
 
-- Linguagens: TypeScript, JavaScript, Python, PHP, HTML, CSS.
+- Linguagens: TypeScript, JavaScript, Python, HTML, CSS.
 - Tela: React, Next.js, Vue, React Native, Expo, Tailwind, shadcn/ui, three.js, GSAP, Motion.
 - Estado e rotas: TanStack Query, TanStack Router, Pinia, Vue Router, React Router.
 - Servidor: Node.js, NestJS, Express, Fastify, Socket.IO, Swagger, JWT.
