@@ -138,7 +138,6 @@ export const projetosGaleria: readonly ProjetoComImagem[] = [
     descricao:
       "Controle financeiro pessoal: painel, transações, metas e perfil, com conta de demonstração.",
     stack: ["Vue 3", "Pinia", "Vue Router", "Firebase"],
-    codigo: repositorio("ProjetoFinancias"),
     imagem: "financeapp",
   },
   {
@@ -147,7 +146,6 @@ export const projetosGaleria: readonly ProjetoComImagem[] = [
     descricao:
       "Loja em Expo Router com vitrine, carrinho, painel administrativo e login por API PHP.",
     stack: ["Expo Router", "React Native", "PHP", "MySQL"],
-    codigo: repositorio("Aplicativo"),
     imagem: "aplicativo-fast",
   },
   {
@@ -170,7 +168,6 @@ export const projetosGaleria: readonly ProjetoComImagem[] = [
     categoria: "Estudo",
     descricao: "Login com Firebase Auth, rotas protegidas e painel de despesas.",
     stack: ["Vue 3", "Pinia", "Vue Router", "Firebase"],
-    codigo: repositorio("ProjetoVue"),
     imagem: "vue-firebase",
   },
   {
@@ -210,6 +207,5 @@ export const projetosSemImagem: readonly Projeto[] = [
     categoria: "Sistema web",
     descricao: "Loja MVC renderizada no servidor, com upload de imagens e sessões.",
     stack: ["Express", "EJS", "MySQL", "Sequelize"],
-    codigo: repositorio("ecommerce"),
   },
 ];

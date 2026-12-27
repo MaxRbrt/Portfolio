@@ -53,15 +53,15 @@ Repositório privado aparece sem link de código. Dados em `src/data/projetos.ts
 | 06 | TicketFlow | TicketFlow | público | https://projetoticketflow-c3b5c.web.app | ticketflow |
 | 07 | Vinicio Campos | LandingPageVC | público | https://landingpage-1d1b2.firebaseapp.com/ | vinicio |
 | 08 | Loja NX | ProjetoNestFront | público | — | loja-nx |
-| 09 | FinanceApp | ProjetoFinancias | público | — | financeapp (tela de entrar) |
-| 10 | FAST | Aplicativo | público | — | aplicativo-fast (tela de entrar, web) |
+| 09 | FinanceApp | ProjetoFinancias | privado | — | financeapp (tela de entrar) |
+| 10 | FAST | Aplicativo | privado | — | aplicativo-fast (tela de entrar, web) |
 | 11 | Tech Test Lab | Teste-Anima-es | privado | — | tech-test-lab |
 | 12 | Calculadora | Prompt-Calculadora | privado | — | calculadora |
-| 13 | Vue + Firebase | ProjetoVue | público | — | vue-firebase (tela de entrar) |
+| 13 | Vue + Firebase | ProjetoVue | privado | — | vue-firebase (tela de entrar) |
 | 14 | Portfólio | Portfolio | público | https://maxrbrt.github.io/Portfolio/ | portfolio |
 | 15 | Perfil do GitHub | MaxRbrt | público | — | perfil-github |
 | 16 | API Loja NX | ProjetoNest | privado | — | sem imagem (precisa de PostgreSQL) |
-| 17 | E-commerce | ecommerce | público | — | sem imagem (precisa de MySQL) |
+| 17 | E-commerce | ecommerce | privado | — | sem imagem (precisa de MySQL) |
 
 Projeto sem site foi rodado localmente para a captura, sem banco e sem gravar dados. Telas que
 dependem de login ou de API ficaram na tela de entrar.
